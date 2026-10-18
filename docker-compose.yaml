@@ -199,6 +199,7 @@ services:
       retries: 3
       start_period: 10s
     restart: unless-stopped
+    # entrypoint: ["tail","-f","/dev/null"] # for development
     ports:
       - "${GAIA_SOLR_API_PORT}:8983"
     volumes:

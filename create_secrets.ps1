@@ -24,5 +24,8 @@ if (-not (Test-Path ".\secrets\gaia\USGS_PASSWORD")) {
 if (-not (Test-Path ".\secrets\gaia\USGS_USER")) {
   New-Item -Path ".\secrets\gaia\USGS_USER" -ItemType File
 }
+if (-not (Test-Path ".\secrets\gaia\HARVARD_DATAVERSE_KEY")) {
+  New-Item -Path ".\secrets\gaia\HARVARD_DATAVERSE_KEY" -ItemType File
+}
 
 Write-Host "all secrets checked and created as empty if none found"Item_type

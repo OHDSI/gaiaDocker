@@ -10,5 +10,6 @@ if [ ! -f ./secrets/gaia/CENSUS_API_KEY ]; then touch ./secrets/gaia/CENSUS_API_
 if [ ! -f ./secrets/gaia/COPERNICUS_KEY ]; then touch ./secrets/gaia/COPERNICUS_KEY; fi
 if [ ! -f ./secrets/github_patgaia/USGS_PASSWORD ]; then touch ./secrets/gaia/USGS_PASSWORD; fi
 if [ ! -f ./secrets/github_patgaia/USGS_USER ]; then touch ./secrets/gaia/USGS_USER; fi
+if [ ! -f ./secrets/github_patgaia/HARVARD_DATAVERSE_KEY ]; then touch ./secrets/gaia/HARVARD_DATAVERSE_KEY; fi
 
 echo all secrets checked and created as empty if none found
